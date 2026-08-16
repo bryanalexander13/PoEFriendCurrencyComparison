@@ -1,0 +1,6 @@
+history/value_history.json
+history/item_history.json
+creds/user_info.json
+creds/discord_credentials.json
+*.pyc
+logs/app.log
